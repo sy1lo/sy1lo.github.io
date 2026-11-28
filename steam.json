@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T10:16:25.151Z",
+  "updatedAt": "2026-11-28T18:25:19.579Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,24 +13,24 @@
   },
   "stats": {
     "totalGames": 18,
-    "totalMinutes": 19738,
-    "totalHours": 329
+    "totalMinutes": 19807,
+    "totalHours": 330.1
   },
   "recent": [
     {
       "appid": 582010,
       "name": "Monster Hunter: World",
-      "minutes": 1094,
-      "minutesTotal": 7489,
-      "human": "18.2 小时",
+      "minutes": 1102,
+      "minutesTotal": 7537,
+      "human": "18.4 小时",
       "cover": "assets/steam/582010.jpg"
     },
     {
       "appid": 1446780,
       "name": "MONSTER HUNTER RISE",
-      "minutes": 496,
-      "minutesTotal": 558,
-      "human": "8.3 小时",
+      "minutes": 517,
+      "minutesTotal": 579,
+      "human": "8.6 小时",
       "cover": "assets/steam/1446780.jpg"
     },
     {
@@ -50,14 +50,6 @@
       "cover": "assets/steam/1238840.jpg"
     },
     {
-      "appid": 105600,
-      "name": "Terraria",
-      "minutes": 80,
-      "minutesTotal": 1679,
-      "human": "1.3 小时",
-      "cover": "assets/steam/105600.jpg"
-    },
-    {
       "appid": 4379380,
       "name": "Monster Hunter Wilds Prologue Demo",
       "minutes": 59,
@@ -72,15 +64,23 @@
       "minutesTotal": 444,
       "human": "40 分钟",
       "cover": "assets/steam/646570.jpg"
+    },
+    {
+      "appid": 105600,
+      "name": "Terraria",
+      "minutes": 7,
+      "minutesTotal": 1679,
+      "human": "7 分钟",
+      "cover": "assets/steam/105600.jpg"
     }
   ],
   "topGames": [
     {
       "appid": 582010,
       "name": "Monster Hunter: World",
-      "minutes": 7489,
-      "hours": 124.8,
-      "human": "124.8 小时",
+      "minutes": 7537,
+      "hours": 125.6,
+      "human": "125.6 小时",
       "cover": "assets/steam/582010.jpg"
     },
     {
