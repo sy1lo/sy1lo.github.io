@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:08:37.700Z",
+  "updatedAt": "2026-11-30T16:06:13.289Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,33 +13,41 @@
   },
   "stats": {
     "totalGames": 18,
-    "totalMinutes": 19807,
-    "totalHours": 330.1
+    "totalMinutes": 19893,
+    "totalHours": 331.6
   },
   "recent": [
     {
       "appid": 582010,
       "name": "Monster Hunter: World",
-      "minutes": 832,
+      "minutes": 675,
       "minutesTotal": 7537,
-      "human": "13.9 小时",
+      "human": "11.3 小时",
       "cover": "assets/steam/582010.jpg"
     },
     {
       "appid": 1446780,
       "name": "MONSTER HUNTER RISE",
-      "minutes": 517,
-      "minutesTotal": 579,
-      "human": "8.6 小时",
+      "minutes": 538,
+      "minutesTotal": 601,
+      "human": "9.0 小时",
       "cover": "assets/steam/1446780.jpg"
     },
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 186,
-      "minutesTotal": 439,
-      "human": "3.1 小时",
+      "minutes": 216,
+      "minutesTotal": 469,
+      "human": "3.6 小时",
       "cover": "assets/steam/2868840.jpg"
+    },
+    {
+      "appid": 1238840,
+      "name": "Battlefield™ 1",
+      "minutes": 62,
+      "minutesTotal": 4439,
+      "human": "1.0 小时",
+      "cover": "assets/steam/1238840.jpg"
     },
     {
       "appid": 4379380,
@@ -50,20 +58,20 @@
       "cover": null
     },
     {
-      "appid": 1238840,
-      "name": "Battlefield™ 1",
-      "minutes": 59,
-      "minutesTotal": 4436,
-      "human": "59 分钟",
-      "cover": "assets/steam/1238840.jpg"
-    },
-    {
       "appid": 646570,
       "name": "Slay the Spire",
-      "minutes": 40,
-      "minutesTotal": 444,
-      "human": "40 分钟",
+      "minutes": 52,
+      "minutesTotal": 455,
+      "human": "52 分钟",
       "cover": "assets/steam/646570.jpg"
+    },
+    {
+      "appid": 311690,
+      "name": "Enter the Gungeon",
+      "minutes": 20,
+      "minutesTotal": 952,
+      "human": "20 分钟",
+      "cover": "assets/steam/311690.jpg"
     },
     {
       "appid": 105600,
@@ -86,9 +94,9 @@
     {
       "appid": 1238840,
       "name": "Battlefield™ 1",
-      "minutes": 4436,
-      "hours": 73.9,
-      "human": "73.9 小时",
+      "minutes": 4439,
+      "hours": 74,
+      "human": "74.0 小时",
       "cover": "assets/steam/1238840.jpg"
     },
     {
@@ -118,9 +126,9 @@
     {
       "appid": 311690,
       "name": "Enter the Gungeon",
-      "minutes": 932,
-      "hours": 15.5,
-      "human": "15.5 小时",
+      "minutes": 952,
+      "hours": 15.9,
+      "human": "15.9 小时",
       "cover": "assets/steam/311690.jpg"
     }
   ],
