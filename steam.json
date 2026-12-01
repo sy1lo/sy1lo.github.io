@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:06:13.289Z",
+  "updatedAt": "2026-12-01T06:48:21.243Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,8 +13,8 @@
   },
   "stats": {
     "totalGames": 18,
-    "totalMinutes": 19893,
-    "totalHours": 331.6
+    "totalMinutes": 19957,
+    "totalHours": 332.6
   },
   "recent": [
     {
@@ -36,9 +36,9 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 216,
-      "minutesTotal": 469,
-      "human": "3.6 小时",
+      "minutes": 280,
+      "minutesTotal": 533,
+      "human": "4.7 小时",
       "cover": "assets/steam/2868840.jpg"
     },
     {
@@ -48,14 +48,6 @@
       "minutesTotal": 4439,
       "human": "1.0 小时",
       "cover": "assets/steam/1238840.jpg"
-    },
-    {
-      "appid": 4379380,
-      "name": "Monster Hunter Wilds Prologue Demo",
-      "minutes": 59,
-      "minutesTotal": 59,
-      "human": "59 分钟",
-      "cover": null
     },
     {
       "appid": 646570,
@@ -80,6 +72,14 @@
       "minutesTotal": 1679,
       "human": "7 分钟",
       "cover": "assets/steam/105600.jpg"
+    },
+    {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "minutes": 1,
+      "minutesTotal": 52,
+      "human": "1 分钟",
+      "cover": "assets/steam/431960.jpg"
     }
   ],
   "topGames": [
