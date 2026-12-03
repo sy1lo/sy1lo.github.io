@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:19:17.585Z",
+  "updatedAt": "2026-12-03T04:15:23.196Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,8 +13,8 @@
   },
   "stats": {
     "totalGames": 18,
-    "totalMinutes": 20043,
-    "totalHours": 334.1
+    "totalMinutes": 20211,
+    "totalHours": 336.9
   },
   "recent": [
     {
@@ -28,9 +28,9 @@
     {
       "appid": 582010,
       "name": "Monster Hunter: World",
-      "minutes": 468,
+      "minutes": 314,
       "minutesTotal": 7537,
-      "human": "7.8 小时",
+      "human": "5.2 小时",
       "cover": "assets/steam/582010.jpg"
     },
     {
@@ -44,9 +44,9 @@
     {
       "appid": 311690,
       "name": "Enter the Gungeon",
-      "minutes": 106,
-      "minutesTotal": 1038,
-      "human": "1.8 小时",
+      "minutes": 257,
+      "minutesTotal": 1190,
+      "human": "4.3 小时",
       "cover": "assets/steam/311690.jpg"
     },
     {
@@ -66,20 +66,20 @@
       "cover": "assets/steam/646570.jpg"
     },
     {
+      "appid": 4379380,
+      "name": "Monster Hunter Wilds Prologue Demo",
+      "minutes": 16,
+      "minutesTotal": 75,
+      "human": "16 分钟",
+      "cover": null
+    },
+    {
       "appid": 105600,
       "name": "Terraria",
       "minutes": 7,
       "minutesTotal": 1679,
       "human": "7 分钟",
       "cover": "assets/steam/105600.jpg"
-    },
-    {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "minutes": 1,
-      "minutesTotal": 52,
-      "human": "1 分钟",
-      "cover": "assets/steam/431960.jpg"
     }
   ],
   "topGames": [
@@ -110,9 +110,9 @@
     {
       "appid": 311690,
       "name": "Enter the Gungeon",
-      "minutes": 1038,
-      "hours": 17.3,
-      "human": "17.3 小时",
+      "minutes": 1190,
+      "hours": 19.8,
+      "human": "19.8 小时",
       "cover": "assets/steam/311690.jpg"
     },
     {
