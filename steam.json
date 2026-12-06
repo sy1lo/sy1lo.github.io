@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:54:11.726Z",
+  "updatedAt": "2026-12-06T10:49:47.320Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,18 +13,10 @@
   },
   "stats": {
     "totalGames": 18,
-    "totalMinutes": 20561,
-    "totalHours": 342.7
+    "totalMinutes": 20611,
+    "totalHours": 343.5
   },
   "recent": [
-    {
-      "appid": 1446780,
-      "name": "MONSTER HUNTER RISE",
-      "minutes": 559,
-      "minutesTotal": 622,
-      "human": "9.3 小时",
-      "cover": "assets/steam/1446780.jpg"
-    },
     {
       "appid": 311690,
       "name": "Enter the Gungeon",
@@ -34,19 +26,27 @@
       "cover": "assets/steam/311690.jpg"
     },
     {
+      "appid": 1446780,
+      "name": "MONSTER HUNTER RISE",
+      "minutes": 419,
+      "minutesTotal": 622,
+      "human": "7.0 小时",
+      "cover": "assets/steam/1446780.jpg"
+    },
+    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 248,
+      "minutes": 166,
       "minutesTotal": 567,
-      "human": "4.1 小时",
+      "human": "2.8 小时",
       "cover": "assets/steam/2868840.jpg"
     },
     {
       "appid": 1238840,
       "name": "Battlefield™ 1",
-      "minutes": 105,
-      "minutesTotal": 4482,
-      "human": "1.8 小时",
+      "minutes": 154,
+      "minutesTotal": 4532,
+      "human": "2.6 小时",
       "cover": "assets/steam/1238840.jpg"
     },
     {
@@ -94,9 +94,9 @@
     {
       "appid": 1238840,
       "name": "Battlefield™ 1",
-      "minutes": 4482,
-      "hours": 74.7,
-      "human": "74.7 小时",
+      "minutes": 4532,
+      "hours": 75.5,
+      "human": "75.5 小时",
       "cover": "assets/steam/1238840.jpg"
     },
     {
