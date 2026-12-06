@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:49:47.320Z",
+  "updatedAt": "2026-12-06T19:13:50.746Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,8 +13,8 @@
   },
   "stats": {
     "totalGames": 18,
-    "totalMinutes": 20611,
-    "totalHours": 343.5
+    "totalMinutes": 20643,
+    "totalHours": 344.1
   },
   "recent": [
     {
@@ -28,9 +28,9 @@
     {
       "appid": 1446780,
       "name": "MONSTER HUNTER RISE",
-      "minutes": 419,
-      "minutesTotal": 622,
-      "human": "7.0 小时",
+      "minutes": 290,
+      "minutesTotal": 654,
+      "human": "4.8 小时",
       "cover": "assets/steam/1446780.jpg"
     },
     {
