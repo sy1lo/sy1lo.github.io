@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08T00:00:04.825Z",
+  "updatedAt": "2026-12-08T10:50:16.546Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
     "profileUrl": "https://steamcommunity.com/profiles/76561198685773960/",
-    "state": 0,
-    "stateText": "离线",
-    "inGame": null,
-    "gameId": null,
+    "state": 1,
+    "stateText": "在线",
+    "inGame": "MONSTER HUNTER RISE",
+    "gameId": "1446780",
     "country": null,
     "createdAt": "2026-06-17T06:59:49.000Z"
   },
