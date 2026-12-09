@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:19:55.000Z",
+  "updatedAt": "2026-12-09T07:05:43.863Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,8 +13,8 @@
   },
   "stats": {
     "totalGames": 18,
-    "totalMinutes": 20795,
-    "totalHours": 346.6
+    "totalMinutes": 20862,
+    "totalHours": 347.7
   },
   "recent": [
     {
@@ -34,6 +34,14 @@
       "cover": "assets/steam/1446780.jpg"
     },
     {
+      "appid": 1238840,
+      "name": "Battlefield™ 1",
+      "minutes": 222,
+      "minutesTotal": 4599,
+      "human": "3.7 小时",
+      "cover": "assets/steam/1238840.jpg"
+    },
+    {
       "appid": 582010,
       "name": "Monster Hunter: World",
       "minutes": 176,
@@ -48,14 +56,6 @@
       "minutesTotal": 567,
       "human": "2.8 小时",
       "cover": "assets/steam/2868840.jpg"
-    },
-    {
-      "appid": 1238840,
-      "name": "Battlefield™ 1",
-      "minutes": 154,
-      "minutesTotal": 4532,
-      "human": "2.6 小时",
-      "cover": "assets/steam/1238840.jpg"
     },
     {
       "appid": 646570,
@@ -94,9 +94,9 @@
     {
       "appid": 1238840,
       "name": "Battlefield™ 1",
-      "minutes": 4532,
-      "hours": 75.5,
-      "human": "75.5 小时",
+      "minutes": 4599,
+      "hours": 76.7,
+      "human": "76.7 小时",
       "cover": "assets/steam/1238840.jpg"
     },
     {
