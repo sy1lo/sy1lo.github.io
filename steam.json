@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:20:14.764Z",
+  "updatedAt": "2026-12-11T21:21:30.279Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,8 +13,8 @@
   },
   "stats": {
     "totalGames": 19,
-    "totalMinutes": 20956,
-    "totalHours": 349.3
+    "totalMinutes": 21095,
+    "totalHours": 351.6
   },
   "recent": [
     {
@@ -26,28 +26,20 @@
       "cover": "assets/steam/311690.jpg"
     },
     {
-      "appid": 1446780,
-      "name": "MONSTER HUNTER RISE",
-      "minutes": 256,
-      "minutesTotal": 694,
-      "human": "4.3 小时",
-      "cover": "assets/steam/1446780.jpg"
-    },
-    {
-      "appid": 1238840,
-      "name": "Battlefield™ 1",
-      "minutes": 222,
-      "minutesTotal": 4599,
-      "human": "3.7 小时",
-      "cover": "assets/steam/1238840.jpg"
-    },
-    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "minutes": 216,
       "minutesTotal": 656,
       "human": "3.6 小时",
       "cover": "assets/steam/2868840.jpg"
+    },
+    {
+      "appid": 1238840,
+      "name": "Battlefield™ 1",
+      "minutes": 162,
+      "minutesTotal": 4599,
+      "human": "2.7 小时",
+      "cover": "assets/steam/1238840.jpg"
     },
     {
       "appid": 582010,
@@ -58,12 +50,20 @@
       "cover": "assets/steam/582010.jpg"
     },
     {
-      "appid": 646570,
-      "name": "Slay the Spire",
-      "minutes": 52,
-      "minutesTotal": 455,
-      "human": "52 分钟",
-      "cover": "assets/steam/646570.jpg"
+      "appid": 3065170,
+      "name": "Monster Hunter Wilds: Ascendance Beta test",
+      "minutes": 139,
+      "minutesTotal": 139,
+      "human": "2.3 小时",
+      "cover": "assets/steam/3065170.jpg"
+    },
+    {
+      "appid": 1446780,
+      "name": "MONSTER HUNTER RISE",
+      "minutes": 135,
+      "minutesTotal": 694,
+      "human": "2.3 小时",
+      "cover": "assets/steam/1446780.jpg"
     },
     {
       "appid": 4379380,
@@ -74,12 +74,12 @@
       "cover": null
     },
     {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "minutes": 1,
-      "minutesTotal": 52,
-      "human": "1 分钟",
-      "cover": "assets/steam/431960.jpg"
+      "appid": 646570,
+      "name": "Slay the Spire",
+      "minutes": 11,
+      "minutesTotal": 455,
+      "human": "11 分钟",
+      "cover": "assets/steam/646570.jpg"
     }
   ],
   "topGames": [
