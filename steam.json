@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:15:41.083Z",
+  "updatedAt": "2026-12-13T18:23:02.125Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -12,9 +12,9 @@
     "createdAt": "2026-06-17T06:59:49.000Z"
   },
   "stats": {
-    "totalGames": 19,
-    "totalMinutes": 21439,
-    "totalHours": 357.3
+    "totalGames": 20,
+    "totalMinutes": 21830,
+    "totalHours": 363.8
   },
   "recent": [
     {
@@ -26,11 +26,19 @@
       "cover": "assets/steam/311690.jpg"
     },
     {
+      "appid": 1446780,
+      "name": "MONSTER HUNTER RISE",
+      "minutes": 434,
+      "minutesTotal": 1014,
+      "human": "7.2 小时",
+      "cover": "assets/steam/1446780.jpg"
+    },
+    {
       "appid": 1238840,
       "name": "Battlefield™ 1",
-      "minutes": 301,
-      "minutesTotal": 4738,
-      "human": "5.0 小时",
+      "minutes": 398,
+      "minutesTotal": 4835,
+      "human": "6.6 小时",
       "cover": "assets/steam/1238840.jpg"
     },
     {
@@ -50,14 +58,6 @@
       "cover": "assets/steam/2868840.jpg"
     },
     {
-      "appid": 1446780,
-      "name": "MONSTER HUNTER RISE",
-      "minutes": 202,
-      "minutesTotal": 782,
-      "human": "3.4 小时",
-      "cover": "assets/steam/1446780.jpg"
-    },
-    {
       "appid": 582010,
       "name": "Monster Hunter: World",
       "minutes": 111,
@@ -66,20 +66,20 @@
       "cover": "assets/steam/582010.jpg"
     },
     {
+      "appid": 438100,
+      "name": "VRChat",
+      "minutes": 62,
+      "minutesTotal": 62,
+      "human": "1.0 小时",
+      "cover": "assets/steam/438100.jpg"
+    },
+    {
       "appid": 4379380,
       "name": "Monster Hunter Wilds Prologue Demo",
       "minutes": 16,
       "minutesTotal": 75,
       "human": "16 分钟",
       "cover": null
-    },
-    {
-      "appid": 646570,
-      "name": "Slay the Spire",
-      "minutes": 11,
-      "minutesTotal": 455,
-      "human": "11 分钟",
-      "cover": "assets/steam/646570.jpg"
     }
   ],
   "topGames": [
@@ -94,9 +94,9 @@
     {
       "appid": 1238840,
       "name": "Battlefield™ 1",
-      "minutes": 4738,
-      "hours": 79,
-      "human": "79.0 小时",
+      "minutes": 4835,
+      "hours": 80.6,
+      "human": "80.6 小时",
       "cover": "assets/steam/1238840.jpg"
     },
     {
