@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:52:20.466Z",
+  "updatedAt": "2026-12-16T21:40:24.032Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -76,9 +76,9 @@
     {
       "appid": 4379380,
       "name": "Monster Hunter Wilds Prologue Demo",
-      "minutes": 16,
+      "minutes": 14,
       "minutesTotal": 75,
-      "human": "16 分钟",
+      "human": "14 分钟",
       "cover": null
     }
   ],
