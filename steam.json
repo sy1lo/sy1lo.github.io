@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:33:34.388Z",
+  "updatedAt": "2026-12-16T12:52:20.466Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -26,20 +26,20 @@
       "cover": "assets/steam/1446780.jpg"
     },
     {
-      "appid": 311690,
-      "name": "Enter the Gungeon",
-      "minutes": 409,
-      "minutesTotal": 1447,
-      "human": "6.8 小时",
-      "cover": "assets/steam/311690.jpg"
-    },
-    {
       "appid": 1238840,
       "name": "Battlefield™ 1",
       "minutes": 395,
       "minutesTotal": 4835,
       "human": "6.6 小时",
       "cover": "assets/steam/1238840.jpg"
+    },
+    {
+      "appid": 311690,
+      "name": "Enter the Gungeon",
+      "minutes": 301,
+      "minutesTotal": 1447,
+      "human": "5.0 小时",
+      "cover": "assets/steam/311690.jpg"
     },
     {
       "appid": 3065170,
