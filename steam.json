@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:53:59.203Z",
+  "updatedAt": "2026-12-19T16:56:28.176Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,8 +13,8 @@
   },
   "stats": {
     "totalGames": 21,
-    "totalMinutes": 22354,
-    "totalHours": 372.6
+    "totalMinutes": 22445,
+    "totalHours": 374.1
   },
   "recent": [
     {
@@ -42,20 +42,20 @@
       "cover": "assets/steam/3065170.jpg"
     },
     {
+      "appid": 2050650,
+      "name": "Resident Evil 4",
+      "minutes": 205,
+      "minutesTotal": 205,
+      "human": "3.4 小时",
+      "cover": "assets/steam/2050650.jpg"
+    },
+    {
       "appid": 582010,
       "name": "Monster Hunter: World",
       "minutes": 146,
       "minutesTotal": 7684,
       "human": "2.4 小时",
       "cover": "assets/steam/582010.jpg"
-    },
-    {
-      "appid": 2050650,
-      "name": "Resident Evil 4",
-      "minutes": 114,
-      "minutesTotal": 114,
-      "human": "1.9 小时",
-      "cover": "assets/steam/2050650.jpg"
     },
     {
       "appid": 2868840,
