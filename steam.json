@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:42:44.913Z",
+  "updatedAt": "2026-12-20T15:12:37.077Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,24 +13,24 @@
   },
   "stats": {
     "totalGames": 21,
-    "totalMinutes": 22445,
-    "totalHours": 374.1
+    "totalMinutes": 22515,
+    "totalHours": 375.3
   },
   "recent": [
     {
       "appid": 1446780,
       "name": "MONSTER HUNTER RISE",
-      "minutes": 750,
+      "minutes": 717,
       "minutesTotal": 1372,
-      "human": "12.5 小时",
+      "human": "11.9 小时",
       "cover": "assets/steam/1446780.jpg"
     },
     {
       "appid": 1238840,
       "name": "Battlefield™ 1",
-      "minutes": 333,
+      "minutes": 303,
       "minutesTotal": 4835,
-      "human": "5.5 小时",
+      "human": "5.0 小时",
       "cover": "assets/steam/1238840.jpg"
     },
     {
@@ -44,9 +44,9 @@
     {
       "appid": 2050650,
       "name": "Resident Evil 4",
-      "minutes": 205,
-      "minutesTotal": 205,
-      "human": "3.4 小时",
+      "minutes": 275,
+      "minutesTotal": 275,
+      "human": "4.6 小时",
       "cover": "assets/steam/2050650.jpg"
     },
     {
