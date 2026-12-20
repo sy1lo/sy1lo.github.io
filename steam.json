@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:27:56.606Z",
+  "updatedAt": "2026-12-20T08:42:44.913Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -28,9 +28,9 @@
     {
       "appid": 1238840,
       "name": "Battlefield™ 1",
-      "minutes": 352,
+      "minutes": 333,
       "minutesTotal": 4835,
-      "human": "5.9 小时",
+      "human": "5.5 小时",
       "cover": "assets/steam/1238840.jpg"
     },
     {
