@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:55:19.362Z",
+  "updatedAt": "2026-12-22T15:48:32.766Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,17 +13,25 @@
   },
   "stats": {
     "totalGames": 21,
-    "totalMinutes": 22515,
-    "totalHours": 375.3
+    "totalMinutes": 22783,
+    "totalHours": 379.7
   },
   "recent": [
     {
       "appid": 1446780,
       "name": "MONSTER HUNTER RISE",
-      "minutes": 717,
+      "minutes": 678,
       "minutesTotal": 1372,
-      "human": "11.9 小时",
+      "human": "11.3 小时",
       "cover": "assets/steam/1446780.jpg"
+    },
+    {
+      "appid": 2050650,
+      "name": "Resident Evil 4",
+      "minutes": 438,
+      "minutesTotal": 438,
+      "human": "7.3 小时",
+      "cover": "assets/steam/2050650.jpg"
     },
     {
       "appid": 1238840,
@@ -42,27 +50,11 @@
       "cover": "assets/steam/3065170.jpg"
     },
     {
-      "appid": 2050650,
-      "name": "Resident Evil 4",
-      "minutes": 275,
-      "minutesTotal": 275,
-      "human": "4.6 小时",
-      "cover": "assets/steam/2050650.jpg"
-    },
-    {
-      "appid": 582010,
-      "name": "Monster Hunter: World",
-      "minutes": 146,
-      "minutesTotal": 7684,
-      "human": "2.4 小时",
-      "cover": "assets/steam/582010.jpg"
-    },
-    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 88,
-      "minutesTotal": 656,
-      "human": "1.5 小时",
+      "minutes": 186,
+      "minutesTotal": 754,
+      "human": "3.1 小时",
       "cover": "assets/steam/2868840.jpg"
     },
     {
@@ -72,6 +64,14 @@
       "minutesTotal": 77,
       "human": "1.3 小时",
       "cover": "assets/steam/438100.jpg"
+    },
+    {
+      "appid": 582010,
+      "name": "Monster Hunter: World",
+      "minutes": 34,
+      "minutesTotal": 7684,
+      "human": "34 分钟",
+      "cover": "assets/steam/582010.jpg"
     },
     {
       "appid": 311690,
