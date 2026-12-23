@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-22T15:48:32.766Z",
+  "updatedAt": "2026-12-23T01:43:05.374Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
     "profileUrl": "https://steamcommunity.com/profiles/76561198685773960/",
-    "state": 0,
-    "stateText": "离线",
-    "inGame": null,
-    "gameId": null,
+    "state": 1,
+    "stateText": "在线",
+    "inGame": "Resident Evil 4",
+    "gameId": "2050650",
     "country": null,
     "createdAt": "2026-06-17T06:59:49.000Z"
   },
   "stats": {
     "totalGames": 21,
-    "totalMinutes": 22783,
-    "totalHours": 379.7
+    "totalMinutes": 22843,
+    "totalHours": 380.7
   },
   "recent": [
     {
@@ -28,9 +28,9 @@
     {
       "appid": 2050650,
       "name": "Resident Evil 4",
-      "minutes": 438,
-      "minutesTotal": 438,
-      "human": "7.3 小时",
+      "minutes": 498,
+      "minutesTotal": 498,
+      "human": "8.3 小时",
       "cover": "assets/steam/2050650.jpg"
     },
     {
