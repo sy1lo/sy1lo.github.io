@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:43:45.302Z",
+  "updatedAt": "2026-12-24T16:24:09.633Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -52,9 +52,9 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 172,
+      "minutes": 98,
       "minutesTotal": 754,
-      "human": "2.9 小时",
+      "human": "1.6 小时",
       "cover": "assets/steam/2868840.jpg"
     },
     {
