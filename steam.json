@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:41:06.823Z",
+  "updatedAt": "2026-12-28T20:45:37.084Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,8 +13,8 @@
   },
   "stats": {
     "totalGames": 22,
-    "totalMinutes": 23612,
-    "totalHours": 393.5
+    "totalMinutes": 23690,
+    "totalHours": 394.8
   },
   "recent": [
     {
@@ -28,9 +28,9 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 352,
-      "minutesTotal": 1008,
-      "human": "5.9 小时",
+      "minutes": 430,
+      "minutesTotal": 1086,
+      "human": "7.2 小时",
       "cover": "assets/steam/2868840.jpg"
     },
     {
@@ -44,9 +44,9 @@
     {
       "appid": 438100,
       "name": "VRChat",
-      "minutes": 152,
+      "minutes": 137,
       "minutesTotal": 214,
-      "human": "2.5 小时",
+      "human": "2.3 小时",
       "cover": "assets/steam/438100.jpg"
     },
     {
@@ -58,14 +58,6 @@
       "cover": "assets/steam/413150.jpg"
     },
     {
-      "appid": 582010,
-      "name": "Monster Hunter: World",
-      "minutes": 34,
-      "minutesTotal": 7684,
-      "human": "34 分钟",
-      "cover": "assets/steam/582010.jpg"
-    },
-    {
       "appid": 311690,
       "name": "Enter the Gungeon",
       "minutes": 29,
@@ -74,12 +66,12 @@
       "cover": "assets/steam/311690.jpg"
     },
     {
-      "appid": 3065170,
-      "name": "Monster Hunter Wilds: Ascendance Beta test",
-      "minutes": 26,
-      "minutesTotal": 283,
-      "human": "26 分钟",
-      "cover": "assets/steam/3065170.jpg"
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "minutes": 1,
+      "minutesTotal": 52,
+      "human": "1 分钟",
+      "cover": "assets/steam/431960.jpg"
     }
   ],
   "topGames": [
@@ -124,12 +116,12 @@
       "cover": "assets/steam/1446780.jpg"
     },
     {
-      "appid": 1449850,
-      "name": "Yu-Gi-Oh!  Master Duel",
-      "minutes": 1031,
-      "hours": 17.2,
-      "human": "17.2 小时",
-      "cover": "assets/steam/1449850.jpg"
+      "appid": 2868840,
+      "name": "Slay the Spire 2",
+      "minutes": 1086,
+      "hours": 18.1,
+      "human": "18.1 小时",
+      "cover": "assets/steam/2868840.jpg"
     }
   ],
   "error": null
