@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:39:22.223Z",
+  "updatedAt": "2026-12-28T09:41:06.823Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -26,20 +26,20 @@
       "cover": "assets/steam/2050650.jpg"
     },
     {
-      "appid": 1446780,
-      "name": "MONSTER HUNTER RISE",
-      "minutes": 358,
-      "minutesTotal": 1372,
-      "human": "6.0 小时",
-      "cover": "assets/steam/1446780.jpg"
-    },
-    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "minutes": 352,
       "minutesTotal": 1008,
       "human": "5.9 小时",
       "cover": "assets/steam/2868840.jpg"
+    },
+    {
+      "appid": 1446780,
+      "name": "MONSTER HUNTER RISE",
+      "minutes": 251,
+      "minutesTotal": 1372,
+      "human": "4.2 小时",
+      "cover": "assets/steam/1446780.jpg"
     },
     {
       "appid": 438100,
