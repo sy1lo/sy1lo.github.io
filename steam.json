@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:25:37.952Z",
+  "updatedAt": "2026-12-30T08:36:23.595Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,8 +13,8 @@
   },
   "stats": {
     "totalGames": 22,
-    "totalMinutes": 23737,
-    "totalHours": 395.6
+    "totalMinutes": 23773,
+    "totalHours": 396.2
   },
   "recent": [
     {
@@ -28,9 +28,9 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 461,
-      "minutesTotal": 1113,
-      "human": "7.7 小时",
+      "minutes": 497,
+      "minutesTotal": 1149,
+      "human": "8.3 小时",
       "cover": "assets/steam/2868840.jpg"
     },
     {
@@ -126,9 +126,9 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 1113,
-      "hours": 18.6,
-      "human": "18.6 小时",
+      "minutes": 1149,
+      "hours": 19.1,
+      "human": "19.1 小时",
       "cover": "assets/steam/2868840.jpg"
     }
   ],
