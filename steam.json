@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:36:23.595Z",
+  "updatedAt": "2026-12-30T16:30:42.022Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
@@ -13,24 +13,24 @@
   },
   "stats": {
     "totalGames": 22,
-    "totalMinutes": 23773,
-    "totalHours": 396.2
+    "totalMinutes": 24032,
+    "totalHours": 400.5
   },
   "recent": [
     {
       "appid": 2050650,
       "name": "Resident Evil 4",
-      "minutes": 792,
-      "minutesTotal": 792,
-      "human": "13.2 小时",
+      "minutes": 953,
+      "minutesTotal": 953,
+      "human": "15.9 小时",
       "cover": "assets/steam/2050650.jpg"
     },
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 497,
-      "minutesTotal": 1149,
-      "human": "8.3 小时",
+      "minutes": 594,
+      "minutesTotal": 1246,
+      "human": "9.9 小时",
       "cover": "assets/steam/2868840.jpg"
     },
     {
@@ -52,8 +52,8 @@
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "minutes": 111,
-      "minutesTotal": 111,
+      "minutes": 112,
+      "minutesTotal": 112,
       "human": "1.9 小时",
       "cover": "assets/steam/413150.jpg"
     },
@@ -126,9 +126,9 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 1149,
-      "hours": 19.1,
-      "human": "19.1 小时",
+      "minutes": 1246,
+      "hours": 20.8,
+      "human": "20.8 小时",
       "cover": "assets/steam/2868840.jpg"
     }
   ],
