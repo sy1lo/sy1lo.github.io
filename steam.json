@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T03:01:29.008Z",
+  "updatedAt": "2026-12-31T10:38:12.820Z",
   "profile": {
     "name": "syllogism48",
     "avatar": "https://avatars.steamstatic.com/a79690a4c52f56a7feb414c1fd847a1db855e610_full.jpg",
     "profileUrl": "https://steamcommunity.com/profiles/76561198685773960/",
-    "state": 0,
-    "stateText": "离线",
+    "state": 1,
+    "stateText": "在线",
     "inGame": null,
     "gameId": null,
     "country": null,
     "createdAt": "2026-06-17T06:59:49.000Z"
   },
   "stats": {
-    "totalGames": 22,
-    "totalMinutes": 24032,
-    "totalHours": 400.5
+    "totalGames": 24,
+    "totalMinutes": 24296,
+    "totalHours": 404.9
   },
   "recent": [
     {
@@ -28,18 +28,18 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 594,
-      "minutesTotal": 1246,
-      "human": "9.9 小时",
+      "minutes": 661,
+      "minutesTotal": 1313,
+      "human": "11.0 小时",
       "cover": "assets/steam/2868840.jpg"
     },
     {
-      "appid": 1446780,
-      "name": "MONSTER HUNTER RISE",
-      "minutes": 151,
-      "minutesTotal": 1372,
-      "human": "2.5 小时",
-      "cover": "assets/steam/1446780.jpg"
+      "appid": 477160,
+      "name": "Human Fall Flat",
+      "minutes": 143,
+      "minutesTotal": 143,
+      "human": "2.4 小时",
+      "cover": "assets/steam/477160.jpg"
     },
     {
       "appid": 438100,
@@ -58,28 +58,28 @@
       "cover": "assets/steam/413150.jpg"
     },
     {
+      "appid": 1446780,
+      "name": "MONSTER HUNTER RISE",
+      "minutes": 83,
+      "minutesTotal": 1372,
+      "human": "1.4 小时",
+      "cover": "assets/steam/1446780.jpg"
+    },
+    {
+      "appid": 238320,
+      "name": "Outlast",
+      "minutes": 54,
+      "minutesTotal": 54,
+      "human": "54 分钟",
+      "cover": "assets/steam/238320.jpg"
+    },
+    {
       "appid": 311690,
       "name": "Enter the Gungeon",
       "minutes": 29,
       "minutesTotal": 1477,
       "human": "29 分钟",
       "cover": "assets/steam/311690.jpg"
-    },
-    {
-      "appid": 646570,
-      "name": "Slay the Spire",
-      "minutes": 19,
-      "minutesTotal": 475,
-      "human": "19 分钟",
-      "cover": "assets/steam/646570.jpg"
-    },
-    {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "minutes": 1,
-      "minutesTotal": 52,
-      "human": "1 分钟",
-      "cover": "assets/steam/431960.jpg"
     }
   ],
   "topGames": [
@@ -126,9 +126,9 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "minutes": 1246,
-      "hours": 20.8,
-      "human": "20.8 小时",
+      "minutes": 1313,
+      "hours": 21.9,
+      "human": "21.9 小时",
       "cover": "assets/steam/2868840.jpg"
     }
   ],
